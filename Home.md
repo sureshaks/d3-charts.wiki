@@ -4,6 +4,17 @@ D3-charts is a framework built around d3.js to easily add visualization charts t
 
 ## API documentation
 
+HTML code
+
+```html
+<html>
+     <body>
+          <div class="my-viz">
+          </div>
+     </body>
+</html>
+```
+
 ### Line chart
 
 ----
@@ -12,7 +23,7 @@ This is the basic usage of the `Line` function to plot a line chart.
 
 ```javascript
 options = {};
-options.element = ".div"; // where to place the chart
+options.element = ".my-viz"; // where to place the chart
 options.data = myData; // the data source
 options.x = "columnX"; // the x-axis column name
 options.y = "columnY"; // the y-axis column name
@@ -52,7 +63,7 @@ This is the basic usage of the `Scatter` function to plot a scatter plot.
 
 ```javascript
 options = {};
-options.element = ".div"; // where to place the chart
+options.element = ".my-viz"; // where to place the chart
 options.data = myData; // the data source
 options.x = "columnX"; // the x-axis column name
 options.y = "columnY"; // the y-axis column name
@@ -92,7 +103,7 @@ This is the basic usage of the `Histogram` function to plot a histogram
 
 ```javascript
 options = {};
-options.element = ".div"; // where to place the chart
+options.element = ".my-viz"; // where to place the chart
 options.data = myData; // the data source
 options.x = "columnX"; // the x-axis column name
 
@@ -129,7 +140,7 @@ This is the basic usage of the `Bar` function to plot a bar plot.
 
 ```javascript
 options = {};
-options.element = ".div"; // where to place the chart
+options.element = ".my-viz"; // where to place the chart
 options.data = myData; // the data source
 options.x = "columnX"; // the x-axis column name
 options.y = "columnY"; // the y-axis column name
